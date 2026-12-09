@@ -18,7 +18,7 @@
         "status": "PASS"
       },
       "rows": 1019,
-      "source_manifest_sha256": "2e59e0eaa32e9df9ef85e397ee7d82b569165f5e644cea9da65b34c97528c445"
+      "source_manifest_sha256": "b353a94af3a7d49cf9c4e72d96765ad1306c6cbf3d02ec63c0e5e2f21b9453e0"
     },
     "NBA": {
       "canonical_sha256": "acfe3d0e880e0c5200f17d6dcb77c67bee6bbe1914e1d779e8d4fb90f0f88f06",
@@ -36,7 +36,7 @@
         "status": "PASS"
       },
       "rows": 616,
-      "source_manifest_sha256": "5b8ac6d661ef0dd28f559fc150ad3011a39cf2bd27d2fa8c957be3ca1bc74b67"
+      "source_manifest_sha256": "62f91917983104a9382c2407c0a70ce652f0cb68b474a59cf2e74c939eee0e6f"
     },
     "NFL": {
       "canonical_sha256": "662027b0bcdb5786ad4139a585d6848d186a7a574b69c64984709c43679b9e74",
@@ -54,7 +54,7 @@
         "status": "PASS"
       },
       "rows": 256,
-      "source_manifest_sha256": "df25d3e3f413f90626b284b4376814a1a357d2962ee4b8711b945d9bccabab1f"
+      "source_manifest_sha256": "d527f54a4e8e7e092a1acae577bee9bc3586e18ce34f64b1de7ccc4315f9cf4e"
     },
     "NHL": {
       "canonical_sha256": "98fe63c06ded2e21e42036a42f88160b1534cc09a6c882bcfdc8dfbd023cee7c",
@@ -72,7 +72,7 @@
         "status": "PASS"
       },
       "rows": 560,
-      "source_manifest_sha256": "8505bd34623ed6a59743c60bfd136df227ebfc11c168a481f013c58f6e823b7b"
+      "source_manifest_sha256": "12ec8e060a65dc766a726de42874636798d48554aed1519324eb87ab80b1eedc"
     }
   },
   "captures": [
@@ -569,6 +569,15 @@
       "raw_sha256": "005ebdc9efd0f6ac8c663bc4ce11abae2aa3a43d19163322369544bc65c3b20b",
       "rows": 0,
       "rows_file": "pregame/2026/12/08/pregame_20261208T074317Z.jsonl",
+      "rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "classification": "ADMISSIBLE_PREGAME",
+      "contract_version": "2",
+      "raw_file": "pregame/2026/12/09/powerhouse_raw_20261209T054623Z.json",
+      "raw_sha256": "f39c3cb45f37bfbaecd3c2c832b7cc7a1057872cfc40b42fdd21aa9dda92a6ae",
+      "rows": 0,
+      "rows_file": "pregame/2026/12/09/pregame_20261209T054623Z.jsonl",
       "rows_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     }
   ],
